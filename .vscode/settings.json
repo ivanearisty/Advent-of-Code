@@ -1,0 +1,11 @@
+{
+  "editor.tabCompletion": "off",
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": true,
+        "javascript": false,
+        "python": false
+    }
+}
